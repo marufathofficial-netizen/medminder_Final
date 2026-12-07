@@ -1,0 +1,26 @@
+node_modules
+dist
+.next
+.env
+uploads
+.env.local
+.env*.local
+
+# Environment secrets
+.env*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.next/
+coverage/
+
+# Deployment
+.vercel/
+
+# Uploads and secrets
+uploads/
+*.pem
